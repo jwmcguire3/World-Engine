@@ -1,0 +1,729 @@
+Here is a workable development workflow for building a show or story project without drifting into either chaos or overdesign.
+
+The goal is to move through stages where each stage has:
+
+a purpose
+a deliverable
+a gate for moving forward
+tests that reveal weakness early
+
+This is meant to help you decide:
+
+what to design now
+what to test in scenes
+what to leave open
+when to lock things
+when to stop planning and write
+Development Workflow
+Stage 0: Spark Capture
+Purpose
+
+Capture the live thing before you bury it in structure.
+
+What you do
+
+Write down the raw signal:
+
+premise fragment
+world feeling
+character pair
+tonal image
+conflict pattern
+emotional charge
+recurring situation
+one scene you can already feel
+Deliverables
+1 sentence: what pulled you in
+1 paragraph: what feels alive
+3 to 10 fragments: images, dynamics, pressures, moods, situations
+Gate
+
+You can state what feels charged without explaining the whole project.
+
+Tests
+
+Ask:
+
+Is there any actual energy here?
+Is this only a concept, or do I feel scenes?
+Is there a human pressure, not just a setting?
+Do I care because it is alive, or because it sounds clever?
+
+If you cannot answer those, do not build a giant system yet.
+
+Stage 1: Premise Lock
+Purpose
+
+Define what kind of machine this is.
+
+What you do
+
+Clarify:
+
+what the project is fundamentally about
+what recurring human pressure it explores
+why it generates more than one story
+why it belongs in this format
+Deliverables
+1-sentence premise
+1-paragraph premise expansion
+1 statement of recurring pressure
+1 statement of why this renews
+Gate
+
+You can explain:
+
+what this is
+why it keeps producing story
+why it is not just a one-off idea
+Tests
+
+Ask:
+
+What keeps causing trouble here?
+Why does this premise not exhaust itself immediately?
+Would this work better as a short film, novel, feature, or series?
+What does the audience come back for?
+
+Fail signs:
+
+the premise is mostly atmosphere
+renewal depends on constantly inventing new external gimmicks
+no clear recurring pressure exists
+Stage 2: Core World Pressure Design
+Purpose
+
+Build the minimum world needed to make behavior consequential.
+
+What you do
+
+Define:
+
+constraints
+incentives
+power
+values
+daily texture
+renewable pressure systems
+
+Do not build huge lore yet.
+
+Deliverables
+
+A lean world summary covering:
+
+what is scarce
+what is rewarded
+who has power
+what is normal
+what is shameful
+what ordinary people do
+what kinds of conflict the world naturally produces
+what is changing
+Gate
+
+The world can now pressure characters in specific ways.
+
+Tests
+
+Ask:
+
+What behavior does this world reward?
+What behavior does it punish?
+What kinds of people rise here?
+What kinds of people break here?
+What conflict would happen even if my main cast disappeared?
+
+Fail signs:
+
+the world is mostly aesthetic
+the world does not alter decisions
+pressure only appears when the plot demands it
+Stage 3: Cast Skeleton Build
+Purpose
+
+Build rough character engines as a system.
+
+What you do
+
+Create 3 to 5 rough character engines together.
+
+For each, define:
+
+scene function
+dominant want
+distortion
+defense style
+group role
+
+Keep it rough.
+
+Deliverables
+3 to 5 character engine cards
+cast contrast grid
+rough relationship map
+anchor trio identified
+Gate
+
+The cast is differentiated and produces multiple kinds of pressure.
+
+Tests
+
+Ask:
+
+Who initiates?
+Who resists?
+Who destabilizes?
+Who forces truth?
+Who absorbs fallout?
+Who creates status pressure?
+Who creates emotional pressure?
+
+Fail signs:
+
+two or more characters do the same job
+everyone reacts with the same rhythm
+one character carries all movement
+nobody creates tenderness, danger, truth, or consequence
+Stage 4: Story Engine Design
+Purpose
+
+Define how trouble renews.
+
+What you do
+
+Identify:
+
+what starts stories
+what kinds of complications recur
+how situations escalate
+what forms of resolution or non-resolution are normal
+Deliverables
+1 story engine summary
+list of 3 to 7 recurring episode/story triggers
+list of 3 to 5 recurring conflict forms
+list of common escalation modes
+Gate
+
+You can explain how stories happen here without inventing from scratch each time.
+
+Tests
+
+Ask:
+
+What starts an episode?
+What makes things worse?
+What type of pressure recurs most naturally?
+Does this engine support more than one flavor of story?
+
+Fail signs:
+
+all plots depend on secrets
+all plots depend on random external events
+the engine is too narrow
+the engine does not fit the tone or cast
+Stage 5: Tone Contract
+Purpose
+
+Define how the material is meant to feel.
+
+What you do
+
+Clarify:
+
+sincerity level
+darkness ceiling
+comedy/drama relationship
+whether pain lands or gets deflected
+whether absurdity lowers or heightens stakes
+emotional territory that is central
+emotional territory that breaks the project
+Deliverables
+1 tonal statement
+list of tonal permissions
+list of tonal violations
+Gate
+
+You know what belongs and what breaks the identity.
+
+Tests
+
+Ask:
+
+Is humiliation funny, painful, or both?
+Are emotional moments protected or undercut?
+Can characters be cruel without breaking the show?
+How sincere can the show get before it becomes false?
+
+Fail signs:
+
+tonal identity is vague
+comedy and drama cancel each other out
+anything seems possible but nothing feels native
+Stage 6: Test Scene Phase
+Purpose
+
+Discover behavioral truth.
+
+What you do
+
+Write 3 to 10 short test scenes.
+
+Use different pressure types:
+
+trivial inconvenience
+status opportunity
+secret concealment
+authority confrontation
+shame exposure
+unexpected tenderness
+chance to escape responsibility
+real emotional confession
+Deliverables
+3 to 10 short scenes
+notes on voice, pairings, dead traits, live tensions
+Gate
+
+The project has moved from concept truth to scene truth.
+
+Tests
+
+Ask:
+
+Which voices actually work?
+Which pairings spark?
+Which designed traits never mattered?
+What kind of scenes become easy?
+Where does the energy show up?
+Who becomes flat on the page?
+
+Fail signs:
+
+characters sound interchangeable
+scenes need explanation to work
+designed tension does not appear in behavior
+only one pairing has life
+the world does not show up in decisions
+Stage 7: Revision and Reclassification
+Purpose
+
+Use evidence from scenes to reshape the project.
+
+What you do
+
+Now revise:
+
+promote what proved alive
+cut what stayed dead
+merge overlaps
+sharpen voices
+revise cast balance
+adjust story engine
+narrow world detail to what actually matters
+Deliverables
+revised cast cards
+revised relationship map
+revised world pressure summary
+revised story engine summary
+list of promoted, cut, merged, and downgraded elements
+Gate
+
+The project now reflects what the writing proved, not just what the notes claimed.
+
+Tests
+
+Ask:
+
+What got stronger in scenes than on paper?
+What looked smart in notes but died in action?
+Which character deserves more space?
+Which one may need merging or cutting?
+What conflict type is overproduced?
+What pressure type is missing?
+
+Fail signs:
+
+you refuse to cut dead material
+you protect early ideas over living ones
+the notes stay unchanged despite scene evidence
+Stage 8: Pilot or Short Complete Draft
+Purpose
+
+See if the architecture holds at real story scale.
+
+What you do
+
+Write:
+
+a pilot
+or a complete short story
+or one complete episode-equivalent
+
+This should prove:
+
+premise
+cast
+tone
+world pressure
+story engine
+reason to continue
+Deliverables
+complete pilot or equivalent
+post-draft assessment
+Gate
+
+The project works at full unit scale, not just scene scale.
+
+Tests
+
+Ask:
+
+What did the pilot actually prove?
+What is the emotional center now?
+What repeated naturally?
+What felt forced?
+What did the audience learn about the machine?
+Does this feel like the beginning of more, or just one contained piece?
+
+Fail signs:
+
+the pilot explains more than it dramatizes
+the cast works only in fragments
+the world still feels decorative
+there is no clear reason to return
+Stage 9: Long-Run Viability Assessment
+Purpose
+
+Test whether the thing can live beyond one unit.
+
+What you do
+
+Assess:
+
+renewable conflict range
+pairings not yet used
+changes that can happen
+what repeats vs what evolves
+hidden world pressure centers
+season or long-form potential
+Deliverables
+episode/story possibility list
+relationship arc possibilities
+stability vs change map
+list of renewable engines
+list of likely exhaustion risks
+Gate
+
+You can imagine future stories without just reskinning the pilot.
+
+Tests
+
+Ask:
+
+Can this generate 10 more stories?
+Are those stories meaningfully different?
+What relationships can shift over time?
+What stays stable without going dead?
+What pressure source may burn out too quickly?
+What part of the world has more story than expected?
+
+Fail signs:
+
+all future stories look like slight variations of the pilot
+only one engine is carrying everything
+no relationship has mutation potential
+escalation options are narrow
+Stage 10: Architecture Lock
+Purpose
+
+Lock the load-bearing truths and stop endless drift.
+
+What you do
+
+Decide what is now:
+
+core law
+strong tendency
+provisional
+optional
+cut
+
+Lock:
+
+premise core
+world pressure core
+cast functions
+tone contract
+main story engine
+main relationship web
+what changes and what must stay stable
+Deliverables
+final architecture summary
+locked project core document
+open questions list
+deferred questions list
+Gate
+
+You now know what is fixed, what is still testable, and what is not worth fussing over yet.
+
+Tests
+
+Ask:
+
+What can no longer change casually?
+What is still under observation?
+What questions are generative now?
+What questions are archive questions I can postpone?
+
+Fail signs:
+
+everything remains equally open
+no priority hierarchy exists
+the project keeps reinventing itself at random
+Stage 11: Production Writing Loop
+Purpose
+
+Move from design to actual body of work without losing the architecture.
+
+What you do
+
+Write more material while continuing smaller feedback loops:
+
+draft
+test
+compare to architecture
+adjust only where evidence is strong
+Deliverables
+episode drafts / story drafts
+architecture change log
+emerging pattern notes
+Gate
+
+The project can keep generating work without collapsing or shapeshifting beyond recognition.
+
+Tests
+
+Ask:
+
+Is the project staying itself?
+Is new material widening or diluting it?
+Am I discovering deeper truth or just drifting?
+Do revisions increase energy or only consistency?
+
+Fail signs:
+
+architecture becomes a prison
+or architecture becomes irrelevant
+new writing repeatedly contradicts the core without productive reason
+Gate Summary
+
+Here are the main gates in compact form.
+
+Gate 1: Spark Gate
+
+There is actual charge, not just concept.
+
+Gate 2: Premise Gate
+
+You know what renews.
+
+Gate 3: World Pressure Gate
+
+The world creates consequence.
+
+Gate 4: Cast Gate
+
+The cast creates differentiated pressure.
+
+Gate 5: Story Engine Gate
+
+You know how stories start and worsen.
+
+Gate 6: Tone Gate
+
+You know what belongs and what breaks.
+
+Gate 7: Scene Truth Gate
+
+Written scenes have revealed what is alive.
+
+Gate 8: Full Unit Gate
+
+A pilot or complete story actually works.
+
+Gate 9: Durability Gate
+
+The project can generate more than one good unit.
+
+Gate 10: Lock Gate
+
+You know what is fixed and what remains open.
+
+Test Types
+
+You asked for stages, gates, and tests, so here is the testing taxonomy in one place.
+
+A. Structural tests
+
+Used early.
+
+Can I state the premise clearly?
+What renews?
+What is the core pressure?
+What is the show/story machine?
+B. World tests
+What does the world reward?
+What does it punish?
+What conflict exists without the main cast?
+Does world detail change behavior?
+C. Cast tests
+Who initiates?
+Who resists?
+Who escalates?
+Who tells truth?
+Who absorbs fallout?
+Who duplicates someone else?
+D. Scene tests
+trivial inconvenience
+shame exposure
+authority challenge
+hidden secret
+emotional confession
+status opportunity
+tenderness
+escape chance
+E. Translation tests
+Is the designed truth visible in behavior?
+Is the world visible in choices?
+Is the relationship visible in asymmetry?
+Is tone visible in scene rhythm?
+F. Durability tests
+Can I generate 10 more stories?
+Are there multiple engines?
+Are there multiple live pairings?
+Is the world deeper than the pilot used?
+G. Identity tests
+What would make this less itself?
+What is non-negotiable?
+What is still open?
+What is distracting but not central?
+Lock vs Open by Stage
+
+This matters a lot.
+
+Early stages: keep open
+exact deeper theme
+symbolic motifs
+full backstories
+long-run arcs
+side character importance
+secondary institutions
+many lore details
+Early stages: lock enough
+premise core
+world pressure basics
+cast functions
+story engine
+tone boundaries
+Middle stages: revise aggressively
+voices
+pairings
+dead traits
+cast emphasis
+world-useful details
+engine shape
+Later stages: lock hard
+what the project is
+what it is not
+what repeats
+what can evolve
+what the audience is here for
+Stopping Rules
+
+These matter because otherwise planning becomes avoidance.
+
+Stop planning and move to scenes when:
+
+the premise is clear
+the world pressures are clear enough
+the cast has distinct scene functions
+the story engine is identifiable
+the tone contract exists
+
+Stop revising architecture and move to full draft when:
+
+test scenes are producing live behavior
+at least 2 to 4 pairings work
+dead traits have been cut
+the world shows up in decisions
+story movement is not dependent on explanation
+
+Stop adding major new systems when:
+
+they do not change scene behavior
+they do not widen story possibility
+they do not sharpen the identity
+they mostly create archive detail
+Most important hidden rule
+
+At every stage ask two separate questions:
+
+1. Is this structurally sound?
+2. Is this alive?
+
+Something that is alive but unstable may need architecture.
+Something that is structured but dead needs cutting or rediscovery.
+
+You need both.
+
+Simplest Working Version
+
+If you want the compressed workflow:
+
+Stage 1
+
+Capture spark.
+
+Stage 2
+
+Lock premise, world pressure, cast skeleton, story engine, tone.
+
+Stage 3
+
+Write 3 to 10 test scenes.
+
+Stage 4
+
+Revise based on what proved alive.
+
+Stage 5
+
+Write pilot or complete short draft.
+
+Stage 6
+
+Assess durability and emotional center.
+
+Stage 7
+
+Lock core architecture.
+
+Stage 8
+
+Write the real body of work.
+
+That is the shortest version that still makes sense.
+
+Final correction
+
+Do not treat this workflow like a factory checklist where each stage is completed perfectly and never revisited.
+
+It is better to think of it as:
+
+forward movement with controlled backtracking
+not chaos
+not rigidity
+
+You move forward, test reality, then loop back only where evidence says the design was wrong or incomplete.
+
+That is the real workflow.

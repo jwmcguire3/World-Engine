@@ -1,0 +1,353 @@
+Single-Page Master Dashboard
+PROJECT IDENTITY
+
+Project:
+Format:
+Genre / mode:
+Target length:
+Current phase:
+Spark / Premise / World / Cast / Story Engine / Book Architecture / Chapter Planning / Test Scenes / Draft 1 / Structural Revision / Character Revision / Pacing Revision / Prose Revision / Continuity / Polish
+
+Core premise:
+One sentence.
+
+Reader promise:
+One sentence.
+
+Recurring pressure:
+One sentence.
+
+Story engine:
+One sentence.
+
+Tone contract:
+One sentence.
+
+CURRENT STATUS
+
+What is locked:
+List only load-bearing truths.
+
+What is still open:
+List only active unknowns.
+
+What was recently discovered:
+What changed from actual writing, not theory.
+
+What was recently cut / merged / promoted:
+Keeps evolution visible.
+
+Current bottleneck:
+What is most limiting progress right now.
+
+Next gate to pass:
+Name the actual gate.
+
+WORLD SNAPSHOT
+
+What the world rewards:
+What the world punishes:
+What is scarce:
+Who has power:
+What ordinary life feels like:
+Main renewable world conflict:
+Current change vector:
+
+Only the essentials.
+
+CAST SNAPSHOT
+
+For each main character, keep this to one line.
+
+Character A: function / want / distortion / group role
+Character B: function / want / distortion / group role
+Character C: function / want / distortion / group role
+Character D: function / want / distortion / group role
+Character E: function / want / distortion / group role
+
+Then:
+
+Anchor trio:
+Most important relationship:
+Most volatile relationship:
+Weakest cast slot right now:
+Best live pairing on the page:
+
+BOOK SNAPSHOT
+
+Book spine:
+What line of movement holds the book together.
+
+POV model:
+Structure model:
+Opening must prove:
+Midpoint shift:
+Ending must deliver:
+
+Chapter count target:
+Drafting protocol:
+Current draft status:
+0%, 20%, 50%, etc.
+
+CHAPTER / SCENE PROGRESS
+Chapters
+
+Planned:
+Drafted:
+Revised structurally:
+Revised for character:
+Revised for pacing:
+Revised for prose:
+Checked for continuity:
+
+Scenes
+
+Test scenes completed:
+Key scenes still missing:
+Best scene so far:
+Scene that proves the project works:
+Scene most likely to be cut or rebuilt:
+
+REVISION CONTROL
+
+Current revision tier:
+Structure / Character / Pacing / Prose / Continuity / Polish
+
+Primary goal of this pass:
+Not fixing during this pass:
+Very important.
+
+Top 3 current problems:
+1.
+2.
+3.
+
+Biggest source of life:
+Biggest source of deadness:
+
+Pass completion condition:
+Concrete rule for moving on.
+
+TESTS / GATES
+Current gate test
+To move forward, I must be able to say yes to:
+Failure signs
+If these are true, I need to step back a level:
+Escalation rule
+
+If this pass reveals a bigger broken level, go back to:
+Premise / World / Cast / Story Engine / Book Structure / Chapter Structure
+
+NEXT ACTIONS
+
+Next 3 real tasks:
+1.
+2.
+3.
+
+These should be action-level, not abstract.
+
+Bad:
+
+“think more about tone”
+
+Better:
+
+“rewrite chapter 4 ending to create stronger pull”
+“write shame-exposure test scene for A and C”
+“merge chapter 6 and 7 functions”
+“cut exposition block in chapter 2 and dramatize through conflict”
+
+What I am forbidden to do until those are done:
+Prevents avoidance.
+
+Examples:
+
+no more worldbuilding notes
+no prose polishing
+no side character expansion
+no outlining future books
+RISK PANEL
+
+Most likely structural failure:
+Most likely character failure:
+Most likely pacing failure:
+Most likely prose failure:
+Most likely avoidance behavior:
+
+Protect at all costs:
+The thing with real life in it.
+
+SIGNAL PANEL
+
+What is most alive right now:
+
+world element
+relationship
+character voice
+chapter
+scene
+tonal quality
+
+What keeps proving itself:
+Patterns that survive contact with the page.
+
+What only sounds good in notes but is weak in writing:
+This is one of the most important boxes.
+
+STOP / CONTINUE DECISION
+
+At the bottom of the dashboard:
+
+Right now I should be:
+Designing / Writing scenes / Drafting chapters / Diagnosing / Revising / Polishing
+
+Reason:
+One sentence.
+
+I can move to the next phase when:
+One sentence.
+
+Clean one-page template
+
+You could keep it in this exact layout:
+
+PROJECT
+- Name:
+- Format:
+- Genre/mode:
+- Target length:
+- Current phase:
+
+CORE
+- Premise:
+- Reader promise:
+- Recurring pressure:
+- Story engine:
+- Tone contract:
+
+STATUS
+- Locked:
+- Open:
+- Recently discovered:
+- Recently cut/merged/promoted:
+- Current bottleneck:
+- Next gate:
+
+WORLD
+- Rewards:
+- Punishes:
+- Scarcity:
+- Power:
+- Ordinary life:
+- Renewable conflict:
+- Change vector:
+
+CAST
+- A:
+- B:
+- C:
+- D:
+- E:
+- Anchor trio:
+- Most important relationship:
+- Most volatile relationship:
+- Weakest cast slot:
+- Best live pairing:
+
+BOOK
+- Spine:
+- POV:
+- Structure:
+- Opening must prove:
+- Midpoint shift:
+- Ending must deliver:
+- Chapter target:
+- Draft status:
+- Drafting protocol:
+
+PROGRESS
+- Chapters planned:
+- Chapters drafted:
+- Structurally revised:
+- Character revised:
+- Pacing revised:
+- Prose revised:
+- Continuity checked:
+- Test scenes completed:
+- Best scene:
+- Scene most likely to be rebuilt:
+
+REVISION
+- Current pass:
+- Primary goal:
+- Not fixing now:
+- Top 3 problems:
+- Biggest source of life:
+- Biggest source of deadness:
+- Pass done when:
+
+TESTS / GATES
+- Must be true to move forward:
+  1.
+  2.
+  3.
+- Failure signs:
+  1.
+  2.
+  3.
+- Escalate back to:
+
+NEXT ACTIONS
+- 1.
+- 2.
+- 3.
+- Forbidden until done:
+
+RISK
+- Structural:
+- Character:
+- Pacing:
+- Prose:
+- Avoidance behavior:
+- Protect at all costs:
+
+SIGNAL
+- Most alive right now:
+- Keeps proving itself:
+- Sounds good in notes but weak on page:
+
+DECISION
+- Right now I should be:
+- Reason:
+- Move on when:
+How to use it
+
+Update it at these points:
+
+after architecture work
+after test scenes
+after draft 1
+after each major revision pass
+
+Do not update it constantly while writing.
+That turns it into friction.
+
+Best rhythm:
+
+update at phase boundaries
+update after a meaningful discovery
+update when changing revision tier
+Most important rule
+
+This dashboard should privilege evidence from the page over plans from the notes.
+
+So when there is conflict between:
+
+“what I intended”
+and
+“what is actually alive”
+
+the dashboard should reflect what is alive.
+
+That is its real job.

@@ -1,0 +1,996 @@
+The right MVP is not “all-in-one writing software.”
+It is a Markdown-native narrative architecture system with:
+
+structured notes
+explicit schemas
+dashboards
+validations
+cross-links
+progress states
+
+The main design goal should be:
+
+make the architecture operational without requiring a full custom editor
+
+So the MVP should be:
+
+local-first
+Markdown files
+frontmatter-driven
+templated
+light plugin augmentation
+validator-first, not UI-heavy
+1. MVP scope
+
+Build only what proves these six things:
+
+you can model the architecture stack cleanly
+you can move from premise → world → cast → book → chapter → scene
+you can track project state in one dashboard
+you can validate missing load-bearing fields
+you can track revision passes and gates
+you can do this without turning the system into a wiki graveyard
+
+Do not try to build in v1:
+
+full manuscript editor
+collaborative multiplayer
+AI generation
+visual graph canvas
+mobile-first app
+publishing/export pipeline beyond basic markdown/manuscript assembly
+advanced timeline engine
+
+Those can come later.
+
+2. Core architecture model
+
+The MVP should be built around four layers:
+
+Layer A — Project layer
+
+This defines the whole project.
+
+Examples:
+
+project
+dashboard
+premise
+tone
+story-engine
+world
+cast
+book
+Layer B — Entity layer
+
+These are reusable architecture objects.
+
+Examples:
+
+character
+faction
+institution
+location
+item/system
+relationship
+Layer C — Manuscript layer
+
+These are book-facing objects.
+
+Examples:
+
+chapter
+scene
+beat
+revision-pass
+continuity-log
+draft-log
+Layer D — System layer
+
+These govern workflow and validation.
+
+Examples:
+
+gate
+test-set
+template
+status registry
+schema definition
+warning report
+
+The MVP should treat book/chapter/scene as first-class, not just lore entities.
+
+That is crucial.
+
+3. Data model
+
+Use one-note-per-object with YAML frontmatter.
+
+Core object types
+Project
+
+Top-level container.
+
+Premise
+
+The central project identity.
+
+Tone
+
+Tonal contract and emotional boundaries.
+
+Story Engine
+
+Recurring pressure and movement system.
+
+World
+
+World architecture.
+
+Cast
+
+Cast-level architecture.
+
+Book
+
+Specific manuscript architecture.
+
+Character
+
+Individual character architecture.
+
+Relationship
+
+Pairwise or group relational object.
+
+Faction
+
+Organization or interest block.
+
+Location
+
+Setting node used in scenes.
+
+Chapter
+
+Chapter architecture and progress unit.
+
+Scene
+
+Scene architecture and actual writing unit.
+
+Revision Pass
+
+One discrete revision cycle.
+
+Continuity Entry
+
+Track unresolved or tracked facts.
+
+Dashboard
+
+Single-page project control panel.
+
+4. Note types
+
+This is the minimum useful set.
+
+Required note types for MVP
+1. project
+
+Contains:
+
+top-level identity
+current phase
+locked/open items
+current bottleneck
+next gate
+2. premise
+
+Contains:
+
+premise statement
+reader promise
+recurring pressure
+renewal logic
+3. world
+
+Contains:
+
+world architecture summary
+rewards/punishments
+scarcity
+power
+daily life
+pressure systems
+change vector
+4. cast
+
+Contains:
+
+cast architecture
+anchor trio
+role distribution
+key relationships
+overlap/gap diagnosis
+5. character
+
+Contains:
+
+individual architecture sheet
+6. relationship
+
+Contains:
+
+two or more character IDs
+dynamic
+asymmetry
+recurring conflict
+hidden bond
+volatility
+current state
+7. book
+
+Contains:
+
+book architecture sheet
+spine
+POV
+structure
+opening / midpoint / ending obligations
+draft status
+8. chapter
+
+Contains:
+
+chapter architecture
+function
+state change
+scenes list
+draft and revision status
+9. scene
+
+Contains:
+
+scene architecture
+objective
+opposition
+pressure
+turn
+exit state
+prose draft block
+10. revision_pass
+
+Contains:
+
+pass tier
+goal
+scope
+current problems
+completion gate
+notes
+11. dashboard
+
+Contains:
+
+live project snapshot
+query blocks / generated summaries / warnings
+12. continuity_entry
+
+Contains:
+
+tracked fact
+source note
+status
+affected notes
+resolved/unresolved
+5. Frontmatter fields
+
+Use consistent schemas.
+
+A. Shared base fields for all note types
+id:
+type:
+project:
+status:
+phase:
+tags: []
+created:
+updated:
+links: []
+summary:
+Recommended meanings
+id: stable unique ID
+type: note type enum
+project: project slug
+status: active / draft / locked / deprecated / cut / archived
+phase: relevant workflow phase
+links: canonical linked note IDs
+summary: one-line purpose
+B. project frontmatter
+id:
+type: project
+project:
+status:
+phase:
+format:
+genre:
+mode:
+target_length:
+current_gate:
+next_gate:
+locked_items: []
+open_items: []
+bottleneck:
+next_actions: []
+core_premise_note:
+world_note:
+cast_note:
+story_engine_note:
+tone_note:
+book_notes: []
+dashboard_note:
+C. premise frontmatter
+id:
+type: premise
+project:
+status:
+phase:
+reader_promise:
+recurring_pressure:
+renewal_logic:
+core_question:
+format_fit:
+tone_contract_note:
+story_engine_note:
+book_notes: []
+D. world frontmatter
+id:
+type: world
+project:
+status:
+phase:
+world_mode:
+core_conflicts: []
+rewards: []
+punishes: []
+scarcities: []
+power_holders: []
+ordinary_life:
+change_vector:
+normal_person_profile:
+misfit_profile:
+faction_notes: []
+location_notes: []
+book_notes: []
+E. cast frontmatter
+id:
+type: cast
+project:
+status:
+phase:
+anchor_trio: []
+main_characters: []
+key_relationships: []
+most_volatile_relationship:
+most_important_relationship:
+weakest_cast_slot:
+best_live_pairing:
+pressure_roles:
+  initiator:
+  resistor:
+  escalator:
+  truth_forcer:
+  fallout_absorber:
+conflict_gaps: []
+overlaps: []
+book_notes: []
+F. character frontmatter
+id:
+type: character
+project:
+status:
+phase:
+role_in_show:
+scene_function:
+group_role:
+visible_want:
+hidden_need:
+dominant_fear:
+distortion:
+defense_style:
+false_theory_of_life:
+shame_core:
+decision_rule:
+primary_competence:
+systematic_weakness:
+story_gravity:
+speech_rhythm:
+break_condition:
+relationship_notes: []
+book_specific_roles: []
+chapter_notes: []
+scene_notes: []
+G. relationship frontmatter
+id:
+type: relationship
+project:
+status:
+phase:
+characters: []
+dynamic:
+underlying_asymmetry:
+recurring_conflict:
+hidden_bond:
+volatility:
+current_state:
+book_relevance: []
+chapter_relevance: []
+scene_relevance: []
+H. book frontmatter
+id:
+type: book
+project:
+status:
+phase:
+series_position:
+genre:
+target_length:
+reader_promise:
+book_spine:
+pov_model:
+structure_model:
+opening_must_prove:
+midpoint_shift:
+ending_must_deliver:
+draft_percent:
+drafting_protocol:
+main_conflict:
+primary_emotional_track:
+chapter_notes: []
+revision_pass_notes: []
+continuity_notes: []
+I. chapter frontmatter
+id:
+type: chapter
+project:
+book:
+status:
+phase:
+chapter_number:
+working_label:
+chapter_function:
+placement_role:
+surface_objective:
+underlying_objective:
+primary_pressure:
+entry_state:
+exit_state:
+ending_mode:
+scene_notes: []
+draft_status:
+revision_status:
+cut_candidate: false
+merge_candidate: false
+Suggested enums
+draft_status: not_started / outlined / rough / drafted / revised / locked
+revision_status: none / structural / character / pacing / prose / continuity / complete
+J. scene frontmatter
+id:
+type: scene
+project:
+book:
+chapter:
+status:
+phase:
+scene_number:
+pov_character:
+scene_type:
+why_it_exists:
+surface_situation:
+underlying_situation:
+immediate_objective:
+opposition:
+primary_pressure:
+power_asymmetry:
+entry_state:
+turn:
+exit_state:
+ending_function:
+emotional_movement:
+information_entering: []
+information_withheld: []
+world_pressure_present: []
+draft_status:
+revision_status:
+character_notes: []
+relationship_notes: []
+location_note:
+K. revision_pass frontmatter
+id:
+type: revision_pass
+project:
+book:
+status:
+phase:
+revision_tier:
+goal:
+not_fixing_now: []
+scope_notes: []
+top_problems: []
+biggest_source_of_life:
+biggest_source_of_deadness:
+completion_gate:
+end_decision:
+result_summary:
+revision_tier enum
+structural
+character
+pacing
+prose
+continuity
+polish
+L. continuity_entry frontmatter
+id:
+type: continuity_entry
+project:
+book:
+status:
+category:
+fact:
+source_note:
+affected_notes: []
+severity:
+resolved: false
+resolution_note:
+category examples
+timeline
+injury
+world_rule
+clue
+relationship_state
+promise
+location_fact
+object_fact
+M. dashboard frontmatter
+id:
+type: dashboard
+project:
+status:
+phase:
+current_pass_note:
+current_book_note:
+current_bottleneck:
+next_actions: []
+protect_at_all_costs:
+biggest_risk:
+6. Folder structure
+
+Keep it simple and predictable.
+
+/ProjectName
+  /00_Dashboard
+    project.md
+    dashboard.md
+
+  /01_Core
+    premise.md
+    tone.md
+    story-engine.md
+
+  /02_World
+    world.md
+    /Factions
+    /Locations
+    /Institutions
+    /Systems
+
+  /03_Cast
+    cast.md
+    /Characters
+    /Relationships
+
+  /04_Books
+    /Book-01
+      book.md
+      /Chapters
+      /Scenes
+      /Revision
+      /Continuity
+    /Book-02
+
+  /05_Templates
+    project-template.md
+    premise-template.md
+    world-template.md
+    cast-template.md
+    character-template.md
+    relationship-template.md
+    book-template.md
+    chapter-template.md
+    scene-template.md
+    revision-pass-template.md
+    continuity-template.md
+    dashboard-template.md
+
+  /06_System
+    schema-reference.md
+    workflow.md
+    gates.md
+    tests.md
+    field-guidelines.md
+
+  /07_Archive
+    cut-notes
+    deprecated
+    old-versions
+Why this folder structure works
+separates architecture from manuscript
+keeps system docs isolated
+makes template system visible
+allows multiple books in one project
+preserves archive without cluttering active workspace
+7. What should be templates vs plugin features
+
+This is the key practical distinction.
+
+Templates should handle
+
+Anything that is:
+
+mostly static structure
+textual guidance
+frontmatter seeding
+reusable note scaffolding
+Put into templates
+project template
+world sheet
+cast sheet
+character sheet
+relationship sheet
+book sheet
+chapter sheet
+scene sheet
+revision pass sheet
+continuity entry sheet
+dashboard skeleton
+
+Templates should include:
+
+required frontmatter fields
+section headings
+prompt questions
+minimal examples
+placeholder query areas
+
+This lets the system work immediately, even before plugin code exists.
+
+Plugin features should handle
+
+Anything that is:
+
+repetitive
+validation-based
+aggregative
+query-driven
+stateful
+hard to maintain manually
+Plugin feature set for MVP
+Feature 1: Note creation wizard
+
+Create new note by type:
+
+character
+chapter
+scene
+revision pass
+etc.
+
+Auto-fill:
+
+IDs
+folder placement
+linked project/book/chapter fields
+numbering for chapter/scene notes
+Feature 2: Schema validator
+
+Checks required frontmatter by note type.
+
+Examples:
+
+scene missing immediate_objective
+chapter missing exit_state
+book missing reader_promise
+cast note missing anchor_trio
+
+Outputs:
+
+warnings panel
+clickable list of incomplete notes
+Feature 3: Gate validator
+
+Validate phase readiness.
+
+Examples:
+
+cannot move to drafting if no book spine
+structural revision gate fails if chapters lack function fields
+prose pass blocked if structural revision_status incomplete
+
+This turns your workflow into an actual system.
+
+Feature 4: Dashboard aggregator
+
+Auto-build dashboard values from notes.
+
+Examples:
+
+count chapters drafted
+list current cut candidates
+surface scenes without turns
+show current revision pass
+show unresolved continuity entries
+show open bottlenecks
+Feature 5: Link integrity checker
+
+Checks for broken references:
+
+chapter points to missing scene
+relationship points to missing character
+continuity entry missing source note
+Feature 6: Status tracker
+
+Roll-up project status from notes.
+
+Examples:
+
+book draft percent based on chapter states
+revision tier progress
+open vs locked items
+current phase summary
+Feature 7: Continuity panel
+
+Aggregate continuity entries:
+
+unresolved items by severity
+all notes affected
+world-rule warnings
+timeline conflicts
+Feature 8: Manuscript assembly
+
+Basic compilation:
+
+assemble book from chapter order
+optionally include/exclude scene notes
+export flat markdown or text document
+
+This should be light in MVP, not a full publishing formatter.
+
+8. Recommended MVP implementation sequence
+
+Do not build everything at once.
+
+Phase 1 — Template-first prototype
+
+Build:
+
+folder structure
+all templates
+frontmatter schemas
+manual dashboard
+one project filled by hand
+
+Goal:
+prove the model works without code.
+
+Phase 2 — Minimal plugin utilities
+
+Build:
+
+note creation wizard
+ID generation
+schema validator
+dashboard rollups
+
+Goal:
+remove manual friction.
+
+Phase 3 — Workflow enforcement
+
+Build:
+
+gate validator
+revision pass helper
+continuity rollup
+chapter/scene completeness checks
+
+Goal:
+turn the model into a real operating system.
+
+Phase 4 — Manuscript assembly and polish
+
+Build:
+
+chapter ordering
+manuscript export
+revision summaries
+warning views
+
+Goal:
+make it fully usable for real projects.
+
+9. Validation rules for MVP
+
+These matter a lot.
+
+Required-field validation
+
+By note type.
+
+Relationship validation
+
+All references must resolve.
+
+State-change validation
+
+Chapters and scenes should have:
+
+entry state
+exit state
+turn or equivalent change marker
+Progress validation
+
+Book note should warn if:
+
+no chapters
+no opening requirement
+no ending obligation
+no drafting protocol
+Revision validation
+
+Revision pass should warn if:
+
+top problems missing
+completion gate missing
+trying to start prose pass before structural issues marked complete
+Continuity validation
+
+Warn on:
+
+unresolved high-severity entries
+duplicate conflicting facts
+notes missing book/project linkage
+10. Suggested status enums
+
+Use fixed enums early.
+
+Generic note status
+active
+draft
+locked
+cut
+archived
+deprecated
+phase
+spark
+premise
+world
+cast
+story_engine
+book_architecture
+chapter_planning
+test_scenes
+draft_1
+structural_revision
+character_revision
+pacing_revision
+prose_revision
+continuity
+polish
+complete
+draft_status
+not_started
+outlined
+rough
+drafted
+revised
+locked
+revision_status
+none
+structural
+character
+pacing
+prose
+continuity
+complete
+
+Do not allow freeform chaos here.
+
+11. Example note lifecycle
+Scene lifecycle
+create scene note
+fill architecture fields
+draft prose in body
+mark draft_status: drafted
+revise in relevant passes
+mark revision_status: complete
+lock when chapter stable
+Chapter lifecycle
+chapter created from book
+assign function and state change
+link scenes
+draft chapter
+structural pass
+character pass
+pacing pass
+prose pass
+continuity pass
+locked
+
+This makes the system operational.
+
+12. MVP success criteria
+
+The MVP is successful if you can:
+
+create a project from templates in under 10 minutes
+create a character/chapter/scene note in under 30 seconds
+see current bottlenecks from the dashboard
+detect missing load-bearing fields automatically
+assemble a usable book draft from chapter notes
+track one full revision cycle without confusion
+avoid note sprawl and abandoned wiki behavior
+
+That is enough.
+
+13. What not to overcomplicate in v1
+
+Do not overbuild:
+
+custom database
+visual graph editor
+AI copilot
+drag-and-drop everything
+real-time collaboration
+complex permissions
+mobile sync layer
+elaborate WYSIWYG editor
+plugin-side rich text transforms
+
+The core value is the architecture system, not flashy tooling.
+
+14. Best technology bias for MVP
+
+If you do this in an Obsidian-style environment, the MVP should lean on:
+
+Markdown files
+YAML frontmatter
+templates
+folder conventions
+internal links
+query/plugin APIs
+local JSON cache only if needed for performance
+
+The data should remain readable without the plugin.
+That is very important.
+
+15. Clean recommendation
+
+The MVP should be:
+
+Templates
+all architecture note types
+all section prompts
+all frontmatter scaffolds
+Plugin features
+creation wizard
+schema validator
+dashboard rollups
+gate validator
+continuity rollup
+manuscript assembly
+
+That is the cleanest split.
+
+The templates hold the knowledge model.
+The plugin adds speed, validation, and control.

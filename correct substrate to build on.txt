@@ -1,0 +1,132 @@
+Obsidian is probably the right prototyping substrate, but the wrong ultimate substrate if your standard is “done correctly” for the full system you now mean.
+
+Why I’d split it that way:
+
+Obsidian plugins can work directly against a local vault of Markdown files and modify/read notes through the Vault API, so it is a real programmable substrate, not just a note app. And StoryLine proves Obsidian can already support a serious writing workflow inside that environment: scene boards, timelines, manuscript view, codex entities, validation, setup/payoff tracking, plot-hole detection, export, and plain Markdown + YAML ownership.
+
+But your system is larger than “serious writing workflow.” It wants:
+
+ontology
+workflow/gates
+validation
+drafting
+revision
+continuity
+dashboards
+probably later assistant behavior
+
+That starts to look less like “an Obsidian plugin with some smart views” and more like its own local-first application with a real domain model.
+
+So the cleaner answer is:
+
+Obsidian is still a good starting substrate if your goal is:
+prove the ontology
+test the templates
+run one real project through the workflow
+discover what is overformalized
+discover what fields and validations actually matter
+
+That is still a strong use of Obsidian, and StoryLine is evidence that the environment can sustain a lot more than lightweight note-taking.
+
+Obsidian is the wrong long-term substrate if your goal is:
+build the full system as a coherent product
+control the UX end to end
+enforce stage/gate logic deeply
+build manuscript/revision/continuity tooling as first-class behavior rather than plugin overlays
+avoid becoming dependent on another app’s interaction model
+
+That is where I would stop treating Obsidian as the destination.
+
+So what should the substrate be?
+
+My stronger recommendation now is:
+
+Use a dual-track approach.
+
+Track 1: Obsidian as the proving ground
+
+Use it for:
+
+markdown templates
+frontmatter schemas
+dashboards
+manual/semiautomated validations
+one or two real project runs
+
+Purpose:
+
+prove the model
+find the true minimal ontology
+discover what users actually touch
+learn what should stay text-native
+Track 2: Standalone local-first app as the real destination
+
+For that, I would lean toward something like Tauri rather than “Obsidian forever.” Tauri is explicitly for small, fast, cross-platform desktop/mobile apps with a web frontend and native-side logic, which fits a local-first narrative system much better than trying to permanently live inside someone else’s note UX.
+
+That gives you:
+
+your own workflow model
+your own views
+your own gate logic
+your own revision/continuity UI
+your own manuscript interface
+freedom to keep Markdown import/export without being trapped by a Markdown editor’s assumptions
+The key correction
+
+I would no longer say:
+
+“Build it as an Obsidian plugin.”
+
+I would now say:
+
+“Prototype the ontology and workflow in Obsidian, but architect the real system as an independent local-first product from the beginning.”
+
+That means:
+
+your data model should not depend on Obsidian
+your core validation logic should not depend on Obsidian
+your IDs, schemas, and workflow states should be app-agnostic
+Obsidian should be treated as a test harness and user-lab, not the center of reality
+What this means in practice
+
+If you start now, I would structure it like this:
+
+Phase 1
+
+Build the note schemas, templates, and manual dashboard in Obsidian.
+
+Phase 2
+
+Build the core domain model outside Obsidian:
+
+TypeScript types or JSON Schema
+validation rules
+gate logic
+manuscript assembly rules
+continuity rules
+Phase 3
+
+Make a thin Obsidian plugin that uses that model.
+
+Phase 4
+
+When the ontology stabilizes, move the serious product into a standalone app.
+
+That avoids two bad outcomes:
+
+building a huge plugin that later has to be escaped from
+building a huge standalone app before you know what the system really is
+Blunt bottom line
+
+Obsidian is not the wrong starting substrate.
+It is probably the wrong finishing substrate.
+
+That is the pushback I’d give now.
+
+If you want, I can turn this into an explicit substrate decision memo with:
+
+prototype substrate
+long-term substrate
+what must be substrate-agnostic
+migration path
+risks of Obsidian-first vs standalone-first.

@@ -1,0 +1,1140 @@
+What are the most important aspects for building a world?
+
+Not all categories matter equally. The most important are:
+
+1. Constraints
+
+What can and cannot be done?
+
+This includes:
+
+physical limits
+economic limits
+social limits
+legal limits
+moral limits
+magical/system limits
+informational limits
+
+A world becomes real when limits are felt.
+
+Questions:
+
+What is scarce?
+What is dangerous?
+What is forbidden?
+What is expensive?
+What is slow?
+What is irreversible?
+What is unknowable?
+
+Constraints create stakes.
+
+2. Incentives
+
+What does the world reward?
+
+Questions:
+
+Who wins here?
+What traits get rewarded?
+What behavior gets tolerated?
+What gets punished openly?
+What gets punished quietly?
+What gets glamorized?
+What gets normalized?
+
+If you know incentives, you know what kinds of people the world produces.
+
+3. Power structure
+
+Who can make reality stick?
+
+This includes:
+
+government
+corporations
+religion
+clans/families
+criminal networks
+military
+guilds
+magical elites
+celebrity/status systems
+information brokers
+
+Questions:
+
+Who has formal power?
+Who has informal power?
+Who enforces norms?
+Who is protected?
+Who is expendable?
+What kinds of power actually matter most?
+
+A world feels thin if power is vague.
+
+4. Value system / moral common sense
+
+What do ordinary people think is right, shameful, admirable, pathetic?
+
+This is huge and often underbuilt.
+
+Questions:
+
+What is honorable?
+What is embarrassing?
+What is a good life?
+What counts as success?
+What kinds of failure stain you?
+What do people pretend to believe versus truly believe?
+What hypocrisies are built into the culture?
+
+This determines social conflict and self-concept.
+
+5. Daily life texture
+
+How do people actually live?
+
+Without this, the world becomes abstract.
+
+Questions:
+
+How do people work?
+How do they eat?
+How do they communicate?
+How do they travel?
+What do they fear day to day?
+What do they joke about?
+What is annoying?
+What is routine?
+What small rituals shape life?
+
+This makes the world usable in scenes.
+
+6. Information structure
+
+Who knows what, and how?
+
+This is often missed, but it matters a lot.
+
+Questions:
+
+Is knowledge centralized or diffuse?
+Are people literate?
+Is truth easy to verify?
+Is propaganda common?
+Are there taboo truths?
+Is information slow, fast, manipulated, sacred, private?
+
+Many plots are really about information flow.
+
+7. Conflict generators
+
+What kinds of trouble does this world naturally create?
+
+This is essential.
+
+Examples:
+
+scarce resources
+rigid hierarchy
+unstable borders
+taboo desire
+magical contamination
+bureaucratic absurdity
+inherited duty
+decaying institutions
+factional rivalry
+impossible upward mobility
+external threat
+spiritual dread
+technological dependence
+
+A good world has built-in renewable conflict.
+
+8. Change pressure
+
+What is shifting?
+
+Static worlds can work, but worlds often become more alive when something is changing:
+
+regime transition
+new technology
+weakening religion
+ecological collapse
+magical instability
+demographic change
+class mobility
+cultural fragmentation
+new trade route
+imperial decline
+labor unrest
+
+Change creates uncertainty, and uncertainty creates plot.
+
+
+A. Reality rules
+
+What is materially true?
+
+Includes:
+
+physics
+biology
+geography
+technology
+magic/metaphysics
+cosmology
+death rules
+time rules
+causality rules
+
+This is the substrate.
+
+B. Human order
+
+How is life organized?
+
+Includes:
+
+politics
+law
+economics
+class
+labor
+kinship/family structure
+education
+military
+bureaucracy
+institutions
+
+This is the system layer.
+
+C. Meaning order
+
+How do people interpret existence?
+
+Includes:
+
+religion
+myth
+ideology
+philosophy
+taboos
+rituals
+cultural values
+symbols
+historical memory
+
+This is the belief layer.
+
+D. Everyday lived texture
+
+How does it feel to be alive there?
+
+Includes:
+
+food
+clothing
+housing
+slang
+entertainment
+habits
+common frustrations
+public spaces
+weather/seasonality
+body norms
+age roles
+gender expectations if relevant
+
+This is the scene layer.
+
+E. Pressure systems
+
+What recurrent tensions does the world create?
+
+Includes:
+
+strife
+scarcity
+stigma
+mobility
+corruption
+surveillance
+inheritance
+ecological or magical instability
+colonial extraction
+status competition
+spiritual fear
+
+This is the story layer.
+
+That is a better set of categories.
+
+Which comes first: world or strife?
+
+Neither, exactly.
+
+The right order is usually:
+
+1. Decide what kinds of conflict you want the show/story to naturally generate
+
+For example:
+
+class resentment
+intimacy under hierarchy
+drifting under abundance
+survival under magical contamination
+decaying bureaucracy
+family duty versus selfhood
+meaning hunger in a secular world
+2. Build a world that makes those conflicts structurally likely
+3. Build characters as distinct strategies for living in that world
+
+So the order is often:
+
+desired pressure field → world structure → character adaptations → collisions
+
+That is a strong sequence.
+
+This is better than:
+
+making huge lore first
+then trying to force characters into it
+
+And better than:
+
+making totally free-floating characters
+then inventing a world that serves them artificially
+A practical way to think about strife
+
+Strife usually comes from five layers:
+
+1. Material strife
+
+scarcity, danger, labor, illness, territory, survival
+
+2. Structural strife
+
+law, hierarchy, bureaucracy, debt, class, institutional rules
+
+3. Social strife
+
+status, reputation, shame, exclusion, role pressure
+
+4. Moral strife
+
+duty, guilt, taboo, justice, loyalty, betrayal
+
+5. Existential/metaphysical strife
+
+meaning, death, fate, soul, magic cost, cosmic indifference
+
+Your world should probably not rely equally on all five. Choose which dominate.
+
+Then build characters whose coping strategies differ across those pressures.
+
+What is often missing from worldbuilding
+
+A few things people often skip:
+
+1. What ordinary people believe
+
+Not elite doctrine. Ordinary common sense.
+
+2. What people are wrong about
+
+Collective false beliefs make worlds feel real.
+
+3. What people tolerate despite saying they hate it
+
+This creates hypocrisy and realism.
+
+4. What is emotionally expensive
+
+Not just materially expensive.
+
+5. What people cannot say openly
+
+This generates subtext and tension.
+
+6. What people do when no plot is happening
+
+This creates life texture.
+
+7. What kind of person this world produces as “normal”
+
+Very important for character design.
+
+Best synthesis of character and world
+
+Do not build characters as if they are detachable puzzle pieces.
+Do not build world as inert background.
+
+Build them like this:
+
+World asks:
+what pressures exist here?
+what behavior gets rewarded?
+what behavior gets crushed?
+what myths hold the culture together?
+what tensions renew themselves?
+Character answers:
+what strategy did I develop to survive here?
+what does that strategy cost me?
+where does it fail?
+what kind of people threaten it?
+what kind of world change makes it obsolete?
+
+That creates living story.
+
+A cleaner corrected frame
+
+Instead of “drive plot,” think:
+
+Characters enact strategies inside systems. Plot emerges when those strategies collide under pressure.
+
+That is the better mental model.
+
+Recommended next categories to build
+
+If you want a good order from here, I would cover:
+
+1. World pressure architecture
+What recurring tensions define the setting?
+
+2. Social order and incentives
+How is life organized and what gets rewarded?
+
+3. Reality rules
+Physics, magic, technology, metaphysics.
+
+4. Cultural meaning layer
+Values, taboos, myths, religion, ideology.
+
+5. Daily life texture
+How ordinary people live and feel.
+
+6. Character-world adaptation layer
+How each main character was shaped by this world.
+
+7. Faction / institution map
+Who holds power and how.
+
+8. Change vector
+What is shifting in the world right now?
+
+That would be the next strong system.
+
+
+
+
+Here is a draft built for story-generating worlds, not encyclopedic lore collections.
+
+The point of this sheet is to define a world as a pressure environment:
+
+what kinds of lives it produces
+what kinds of conflict it renews
+what behavior it rewards
+what behavior it punishes
+what people believe, fear, hide, and normalize
+what kinds of stories can happen there easily
+
+It is not meant to force maximum detail.
+It is meant to force the right detail.
+
+World Architecture Sheet
+1. Core World Identity
+
+World / setting name:
+Genre / mode:
+Examples:
+
+grounded social drama
+surreal animated comedy
+science fantasy
+near-future dystopia
+mythic rural horror
+urban occult satire
+
+One-sentence world premise:
+What is this world, in usable terms?
+
+What kind of life this world is built around:
+Examples:
+
+subsistence survival
+bureaucratic maintenance
+prestige competition
+spiritual duty
+technological dependence
+frontier improvisation
+magical labor
+family inheritance
+drifting under abundance
+
+Why this world exists for the story:
+What kind of pressure or experience is it meant to produce?
+
+2. Story Function of the World
+
+This section prevents pretty but useless worldbuilding.
+
+What kinds of conflict this world naturally generates:
+Examples:
+
+class resentment
+status competition
+resource scarcity
+dependence on unstable systems
+inherited duty
+magical corruption
+taboo desire
+institutional absurdity
+identity fracture
+surveillance and concealment
+
+What kinds of stories happen easily here:
+Examples:
+
+schemes
+conspiracies
+rituals gone wrong
+family collisions
+border disputes
+workplace disasters
+moral compromises
+survival tradeoffs
+social humiliations
+faction maneuvering
+
+What kinds of stories do not fit naturally here:
+Important for avoiding tonal drift.
+
+What makes this world different from a generic version of this genre:
+This should be concrete.
+
+3. Reality Rules
+
+This is the substrate of the world.
+
+Physical rules:
+What is materially true?
+
+Questions:
+
+Are normal physics intact?
+What is different?
+What is fragile, dangerous, or impossible?
+How do distance, scale, injury, time, weather, and environment matter?
+
+Biological rules:
+What is true about bodies, aging, sex, reproduction, illness, mutation, species boundaries?
+
+Death rules:
+What happens when people die?
+Can death be delayed, reversed, ritualized, monetized, hidden, weaponized?
+
+Time rules:
+Is time linear, unstable, cyclical, manipulable, sacred?
+
+Metaphysical / magical / supernatural rules:
+If applicable:
+
+what exists?
+what is possible?
+what is the cost?
+who can access it?
+what are the hard limits?
+what common misunderstandings exist?
+
+Technology rules:
+What level of tech exists?
+What is common, rare, controlled, improvised, broken, sacred, stigmatized?
+
+Information limits built into reality:
+Can people observe truth easily?
+Are there hidden layers of reality, illusions, signal interference, prophecy, censorship, or epistemic barriers?
+
+4. Material Conditions
+
+This is one of the most important sections.
+
+What is scarce:
+Examples:
+
+food
+land
+energy
+medicine
+housing
+labor
+legitimacy
+safety
+attention
+magical resources
+mobility
+
+What is abundant:
+Abundance matters too.
+
+What is expensive:
+Not just in money. Time, risk, shame, ritual cost, social cost.
+
+What is cheap:
+What can people burn through casually?
+
+How ordinary people survive:
+What do most people do for work, trade, support, and maintenance?
+
+How wealth works:
+How is value stored, moved, protected, inherited?
+
+What makes someone materially secure:
+What makes someone materially vulnerable:
+
+What kinds of dependency are common:
+Examples:
+
+debt
+family dependency
+patronage
+guild protection
+state rationing
+magical contract
+company housing
+caste duty
+5. Power Architecture
+
+This section defines who can make reality stick.
+
+Formal power holders:
+Examples:
+
+state
+church
+military
+guilds
+corporations
+nobility
+councils
+crime syndicates
+magical orders
+
+Informal power holders:
+Examples:
+
+families
+rumor networks
+celebrities
+elders
+fixers
+information brokers
+local bosses
+black market actors
+
+What kinds of power matter most in practice:
+Examples:
+
+money
+violence
+legitimacy
+religious authority
+information control
+social status
+magical ability
+bureaucratic access
+lineage
+
+Who enforces norms:
+Who gets protection:
+Who gets sacrificed first:
+Who is above the rules:
+Who is trapped by the rules:
+
+How power hides itself:
+Good worlds often have a gap between official narrative and actual force.
+
+6. Social Order
+
+This is how people are sorted and constrained.
+
+Main social divisions:
+Examples:
+
+class
+caste
+region
+species
+religion
+family line
+occupation
+education
+legal status
+magical capacity
+
+What determines social rank:
+Examples:
+
+wealth
+birth
+purity
+competence
+military service
+beauty
+charisma
+obedience
+ritual standing
+public performance
+
+Mobility:
+How easy is it to move up, down, across groups?
+
+What kinds of people are admired:
+What kinds are tolerated:
+What kinds are pitied:
+What kinds are feared:
+What kinds are despised:
+
+What role family/kinship plays:
+How binding is family?
+
+Gender / age / body / lineage expectations:
+Only include if they actually affect story and behavior.
+
+7. Meaning System
+
+This is how people interpret existence.
+
+Dominant belief system(s):
+Religion, ideology, philosophy, myth, secular creed, civic mythology.
+
+Official values:
+What people say is important.
+
+Actual values:
+What behavior really gets rewarded.
+
+Core taboos:
+What is forbidden morally, spiritually, or socially?
+
+Core virtues:
+What is seen as honorable?
+
+What makes a life meaningful here:
+What makes a life shameful here:
+
+Common hypocrisies:
+This is one of the most useful fields.
+
+What ordinary people believe about fate, justice, luck, death, and suffering:
+What elite doctrine says versus what common people actually think:
+
+Important rituals:
+Religious, civic, family, labor, mourning, initiation, status rites.
+
+Sacred or untouchable categories:
+People, places, texts, bloodlines, substances, tools, truths.
+
+8. Information Architecture
+
+This is often neglected and extremely important.
+
+How information travels:
+Examples:
+
+oral
+print
+digital
+magical
+bureaucratic
+messenger networks
+rumor
+state media
+temple record
+algorithmic feed
+
+Who controls truth claims:
+Who gets believed?
+
+What is easy to know:
+What is hard to know:
+What is forbidden to know:
+What is commonly misunderstood:
+
+What people have to lie about to function socially:
+This is powerful for dialogue and subtext.
+
+What kinds of secrets matter:
+Examples:
+
+lineage
+debt
+faith
+power level
+illness
+betrayal
+corruption
+illegal practice
+paternity
+magical contamination
+
+How propaganda, myth, and rumor function:
+Are they peripheral or central?
+
+9. Daily Life Texture
+
+This section keeps the world from becoming abstract.
+
+How ordinary people live day to day:
+Work, home, meals, transit, sleep, family rhythms, bodily realities.
+
+What annoys people:
+Important and often skipped.
+
+What delights people:
+Also important.
+
+What public spaces matter:
+Markets, shrines, bars, platforms, checkpoints, plazas, chatrooms, baths, rooftops.
+
+What private spaces matter:
+Bedrooms, kitchens, workshops, altars, basements, shared halls.
+
+How people speak / common tone:
+Formal, blunt, coded, ritualized, profane, evasive, high-context, status-conscious.
+
+Entertainment / humor / art:
+What do people do when no plot is happening?
+
+Food / clothing / objects that shape life:
+Only at the level needed for scene reality.
+
+Seasonal or cyclical rhythms:
+Harvest, migration, festivals, school terms, fiscal calendars, monsoon, blackout season.
+
+10. Institutions and Systems
+
+This is the operational layer.
+
+Government / governance:
+How decisions get made.
+
+Law and punishment:
+How order is maintained.
+
+Economy and labor:
+How work is structured.
+
+Education / training:
+How people are formed into roles.
+
+Religion / ritual institutions:
+If relevant.
+
+Military / policing / violence monopoly:
+How force is organized.
+
+Health / healing / care systems:
+Who gets care and how.
+
+Infrastructure:
+Transport, water, energy, networks, magical infrastructure.
+
+Bureaucracy:
+How forms, permissions, records, and access shape life.
+
+Points of institutional failure:
+Where the system breaks most often.
+
+11. Renewable Pressure Systems
+
+This section is core for story.
+
+List the ongoing tensions the world keeps generating.
+
+Material pressure:
+scarcity, labor, disease, territory, debt
+
+Structural pressure:
+law, hierarchy, caste, bureaucracy, surveillance
+
+Social pressure:
+status, shame, marriage norms, role expectations, exclusion
+
+Moral pressure:
+duty, loyalty, guilt, taboo, justice, oath
+
+Metaphysical pressure:
+curse, prophecy, cosmic indifference, magic cost, haunting, divine silence
+
+For each major pressure, answer:
+
+What produces it?
+Who benefits from it?
+Who suffers under it?
+What coping strategies does it create?
+What kinds of conflict does it renew?
+
+This section is one of the most valuable in the whole sheet.
+
+12. Change Vector
+
+A world becomes easier to write when something is shifting.
+
+What is changing right now:
+Examples:
+
+regime weakening
+tech disruption
+magical decay
+labor revolt
+climate shift
+new religion spreading
+empire collapse
+demographic change
+rising inequality
+social liberalization
+surveillance expansion
+
+Who sees the change clearly:
+Who benefits from it:
+Who is threatened by it:
+Who denies it:
+What old order is breaking:
+What new order is emerging:
+
+This creates story momentum beyond static lore.
+
+13. World-Character Interface
+
+This is where the world starts becoming usable.
+
+What kind of person this world produces as “normal”:
+Very important.
+
+What traits the world rewards:
+What traits the world punishes:
+What traits the world romanticizes falsely:
+What traits survive but do not flourish:
+
+What survival strategies people commonly adopt:
+Examples:
+
+strategic charm
+silence
+overwork
+religious devotion
+family loyalty
+opportunism
+coded speech
+brute force
+technical mastery
+emotional numbness
+
+What kinds of people become misfits here:
+What kinds of people become dangerous here:
+What kinds of people rise fastest here:
+
+This section is what connects worldbuilding to character design.
+
+14. Faction / Interest Map
+
+Even if the setting is small, this helps.
+
+For each major faction or interest group:
+
+Name:
+What they want:
+What resources they control:
+What story they tell about themselves:
+What they actually do:
+Who they oppose:
+Who depends on them:
+How they recruit / retain loyalty:
+What internal contradiction weakens them:
+
+This does not need to be huge.
+It just needs to reveal force lines.
+
+15. Tone and Aesthetic Reality
+
+This is about how the world feels.
+
+Emotional baseline of the world:
+Examples:
+
+brittle optimism
+dread under routine
+grim endurance
+ecstatic instability
+stagnant melancholy
+cynical performance
+cozy decay
+
+What beauty looks like here:
+What ugliness looks like here:
+What success looks like here:
+What failure looks like here:
+
+What kind of sensory texture dominates:
+Examples:
+
+dust and heat
+polished surfaces and hidden rot
+neon overstimulation
+wet stone and ritual smoke
+rust, fluorescent hum, cheap plastic
+
+This helps unify scenes.
+
+16. World Stress Tests
+
+This section tells you whether the world actually works for story.
+
+How does the world respond to:
+
+A resource shortage
+A public scandal
+A death of someone important
+A technological or magical failure
+A challenge to authority
+A moral transgression
+An outsider entering the system
+A rumor spreading
+A group trying to leave the system
+A truth becoming public
+
+For each one, answer:
+
+who acts first
+who suppresses
+who profits
+who gets blamed
+what ordinary people do
+what institutions do
+what hidden fractures appear
+
+If these answers are vague, the world is not operational yet.
+
+Required fields for early world design
+
+If you want the lean version, these matter most first:
+
+one-sentence world premise
+what kinds of conflict it naturally generates
+reality rules
+what is scarce / abundant
+who holds power
+what is valued / shamed
+how ordinary people live
+what secrets and information constraints matter
+renewable pressure systems
+change vector
+what kind of person the world produces as normal
+
+That is enough to make the world story-capable.
+
+One-page compressed version
+World Architecture Card
+
+World premise:
+Genre/mode:
+Story purpose of world:
+Main renewable conflicts:
+What kinds of stories happen easily here:
+
+Reality
+physical rules
+magical/metaphysical rules
+death rules
+tech level
+information limits
+Material life
+what is scarce
+what is abundant
+how ordinary people survive
+what dependency structures exist
+Power
+formal power
+informal power
+what kind of power matters most
+who is protected
+who is expendable
+Social order
+main divisions
+rank logic
+mobility
+admired / feared / despised types
+Meaning system
+official values
+actual values
+taboos
+virtues
+common hypocrisies
+key rituals
+Daily life
+work
+home
+speech style
+public spaces
+annoyances / pleasures
+seasonal rhythms
+Pressure systems
+material
+structural
+social
+moral
+metaphysical
+Change
+what is shifting
+who benefits
+who is threatened
+what old order is breaking
+Character interface
+rewarded traits
+punished traits
+common survival strategies
+normal person profile
+misfit profile
+Factions
+key groups
+what they want
+what they control
+their contradiction
+Stress tests
+shortage
+scandal
+outsider
+truth reveal
+authority challenge
+Important correction
+
+Do not try to answer every world question at equal depth.
+
+The world architecture sheet is not for building an encyclopedia.
+It is for finding:
+
+the world’s constraints
+the world’s incentives
+the world’s power
+the world’s meaning system
+the world’s daily texture
+the world’s renewable conflicts
+the world’s change pressure
+the world’s effect on character
+
+That is what matters most.
+
+What this sheet still needs later
+
+After this, the next likely sheets would be:
+
+Faction architecture sheet
+institution architecture sheet
+character-world adaptation sheet
+story engine sheet
+episode/plot architecture sheet
+
+That would round out the full system.

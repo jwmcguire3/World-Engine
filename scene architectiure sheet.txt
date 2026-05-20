@@ -1,0 +1,590 @@
+A scene architecture sheet should be the most behavior-close tool in the stack.
+
+It exists to answer:
+
+why this scene deserves to exist
+what pressure is active inside it
+who wants what right now
+what changes
+how the scene earns the next scene
+
+It should sit:
+
+below chapter architecture
+above raw drafting
+close enough to the page that it affects actual writing
+
+A scene is not just “people talking” or “something happening.”
+A scene is a unit of pressure and change.
+
+Scene Architecture Sheet
+1. Scene Identity
+
+Scene number / label:
+Chapter location:
+POV character:
+If relevant.
+
+Why this scene exists:
+This is one of the most important fields.
+
+Examples:
+
+force a hidden tension into the open
+create a false sense of safety
+reveal the real power dynamic
+push the character into a worse option
+deliver key information through conflict
+deepen attraction while increasing risk
+expose the cost of the world’s rules
+make the protagonist fail in their usual way
+
+If you cannot answer this clearly, the scene may not need to exist.
+
+2. Structural Function
+
+Scene type:
+Examples:
+
+confrontation
+negotiation
+concealment
+seduction
+investigation
+instruction
+escape
+revelation
+aftermath
+ritual
+procedural problem-solving
+public performance
+private breakdown
+
+What this scene does for the chapter:
+What this scene does for the book:
+
+Examples:
+
+increases pressure
+changes relationship state
+reveals key truth
+delivers a setback
+reframes prior assumptions
+shifts tactics
+lets cost land
+gives the reader needed clarity
+
+What would be lost if this scene were cut:
+Very strong test.
+
+3. Scene Spine
+
+This is the core.
+
+Surface situation:
+What is happening externally?
+
+Underlying situation:
+What is really happening underneath?
+
+Examples:
+
+surface: a conversation over dinner
+underlying: a status war disguised as politeness
+surface: getting information from a clerk
+underlying: testing whether the protagonist can lie under pressure
+
+Primary pressure:
+What is squeezing the moment?
+
+Primary conflict type:
+
+interpersonal
+internal
+practical
+institutional
+informational
+status
+romantic
+moral
+survival
+
+Scene in one line:
+Compression test.
+
+4. Entry State
+
+You need to know what is true when the scene begins.
+
+What is true at the start:
+What each relevant character believes at the start:
+What each relevant character wants at the start:
+What each relevant character is hiding at the start:
+What emotional temperature the scene begins at:
+
+This prevents vague drift.
+
+5. Objective and Opposition
+
+This is where the scene becomes active.
+
+For the main character in the scene:
+
+Immediate objective:
+What do they want right now?
+
+Why they want it now:
+Why is this moment not optional?
+
+Strategy:
+How are they trying to get it?
+
+What stands in the way:
+This can be another character, world pressure, shame, time, authority, confusion, desire, etc.
+
+What they risk by trying:
+What they risk by not trying:
+
+For opposing force(s):
+
+Opposing objective:
+Opposing strategy:
+Opposing leverage:
+
+A scene becomes real when objectives are live and incompatible.
+
+6. Power and Asymmetry
+
+Scenes get interesting when someone has leverage.
+
+Who has more power at the start:
+What kind of power is it:
+Examples:
+
+social
+institutional
+emotional
+informational
+physical
+moral
+sexual
+economic
+procedural
+
+What asymmetry defines the scene:
+Examples:
+
+one knows more
+one needs more
+one is allowed to leave
+one is being watched
+one can punish
+one is emotionally exposed
+one controls the frame
+
+How the power balance shifts, if at all:
+
+This is a very important field.
+
+7. Beat Progression
+
+This is the internal movement of the scene.
+
+Do not over-outline every line, but define the major beats.
+
+Beat 1
+what happens
+what pressure is active
+what the main tactic is
+what changes slightly
+Beat 2
+what intensifies
+what fails or lands
+what gets revealed or distorted
+Beat 3
+where the turn starts
+what becomes unavoidable
+
+Continue as needed.
+
+At minimum, define:
+
+Opening beat:
+Escalation beat:
+Turn beat:
+Exit beat:
+
+A scene without a turn is often just a state, not a scene.
+
+8. Turn / Pivot
+
+This is one of the most important parts.
+
+What changes the scene’s direction:
+Examples:
+
+a lie gets spotted
+desire becomes visible
+someone refuses the frame
+a practical obstacle enters
+a new fact appears
+emotional control breaks
+status flips
+someone says the real thing
+outside pressure interrupts
+
+Why this turn matters:
+What becomes newly true after the turn:
+
+If the scene never turns, it may be static.
+
+9. Exit State
+
+This is just as important as entry state.
+
+What is true at the end that was not true at the start:
+What changed in knowledge:
+What changed in relationship:
+What changed in tactic:
+What changed in emotional state:
+What changed in cost or danger:
+
+If the scene ends with almost the same state it began with, it may not be earning its space.
+
+10. Emotional Architecture
+
+A structurally sound scene can still be dead emotionally.
+
+Primary emotional tone:
+Examples:
+
+irritation
+dread
+hope
+shame
+seduction
+exhaustion
+brittle humor
+confusion
+relief
+grief held in place
+
+Emotional movement:
+Examples:
+
+confidence → exposure
+politeness → hostility
+numbness → longing
+playfulness → danger
+certainty → self-doubt
+resentment → dependence
+clarity → dread
+
+Whose emotion matters most here:
+What emotional beat must land:
+What emotional beat should stay restrained:
+
+This helps control overacting on the page.
+
+11. Information Architecture
+
+This matters for both fiction and nonfiction scenes.
+
+What information enters here:
+What information is withheld:
+What information is distorted:
+What the audience/reader should now suspect:
+What the characters misunderstand:
+
+How the information is delivered:
+
+dialogue
+action
+body language
+internal thought
+interruption
+example
+demonstration
+environment
+procedural detail
+
+What would make this feel like an info-dump:
+
+12. World Pressure Presence
+
+This section prevents the world from disappearing during scene writing.
+
+How the world is present in this scene:
+Examples:
+
+law constrains speech
+scarcity affects choices
+ritual shapes behavior
+class difference shapes tone
+surveillance alters honesty
+magic/tech rules create stakes
+social taboo creates subtext
+institutional procedure slows urgency
+
+What would make this scene feel detachable from the world:
+Important anti-generic test.
+
+13. Dialogue and Subtext Design
+
+Especially useful for dialogue-heavy scenes.
+
+What is being said openly:
+What is being negotiated underneath:
+Who cannot say what directly:
+Who is trying to control the frame through language:
+Who leaks the truth unintentionally:
+
+Dominant dialogue mode:
+Examples:
+
+clipped sparring
+performative politeness
+verbal steamrolling
+evasive humor
+brittle sincerity
+strategic calm
+pseudo-cooperative exchange
+confession under resistance
+
+Subtext level:
+
+low / direct
+medium
+high / strongly indirect
+14. Pacing Within the Scene
+
+Scene tempo:
+Examples:
+
+fast
+tightening
+stop-start
+calm surface, rising undertow
+spiraling
+slow-burn
+
+Where the scene breathes:
+Where it tightens:
+Where it risks dragging:
+What keeps the reader inside it:
+Examples:
+
+power uncertainty
+desire
+fear of exposure
+curiosity
+emotional instability
+procedural urgency
+15. Ending Function
+
+Scenes should end at the point of maximum useful consequence, not after.
+
+How the scene ends:
+Examples:
+
+relationship damaged
+lie accepted for now
+truth partially exposed
+new tactic chosen
+practical obstacle worsened
+character commits
+emotional reversal
+false peace
+interruption that transforms meaning
+
+What pull the ending creates:
+Into next scene, chapter, or beat.
+
+Why this is the right cut point:
+A strong anti-flab field.
+
+Why not leave earlier or later:
+
+16. Prose Priorities for This Scene
+
+This keeps prose aligned with function.
+
+What the prose should emphasize here:
+Examples:
+
+clarity
+tension
+rhythm
+atmosphere
+embarrassment
+seduction
+procedural precision
+emotional closeness
+sensory discomfort
+
+What the prose should avoid here:
+Examples:
+
+overexplaining motives
+repetitive emotional labeling
+decorative description
+flat filler transitions
+too much interiority killing tension
+too little interiority blurring stakes
+
+Sentence rhythm target:
+
+clipped
+elastic
+dense
+smooth
+fragmented
+observational
+escalating
+17. Risk Flags
+
+This is very useful.
+
+Most likely way this scene fails:
+Examples:
+
+everyone says what they mean too directly
+conflict is too diffuse
+nothing really changes
+scene repeats an earlier beat
+pressure is told, not felt
+the world disappears
+only one character has agency
+dialogue carries no asymmetry
+the scene ends after its real ending
+
+Revision priority:
+What to check first if it is not working.
+
+18. Revision Check
+
+After drafting, ask:
+
+Structural
+Did the scene change state?
+Did it earn its place?
+Character
+Were wants active?
+Did behavior feel specific?
+Did someone reveal themselves under pressure?
+Power
+Was asymmetry clear?
+Did leverage shift or harden?
+Emotional
+Did a real emotional movement occur?
+Was it earned?
+World
+Did the world shape the behavior?
+Could this scene happen in any generic setting?
+Prose
+Did the writing match the scene’s job?
+Did it drag past the turn?
+Required fields before drafting the scene
+
+At minimum, know:
+
+why the scene exists
+immediate objective
+opposition
+primary pressure
+power asymmetry
+entry state
+turn
+exit state
+ending function
+
+If those are missing, the scene is likely still mushy.
+
+Best things to discover during drafting
+
+Do not over-lock these:
+
+exact line readings
+micro-beats
+strongest image
+accidental truth in a line
+unexpected humor
+subtle emotional leakage
+best interruption point
+
+These often appear only while writing.
+
+Best things to reassess after the scene exists
+
+After drafting:
+
+is the real scene different than planned?
+did another character take over?
+is the scene better as shorter?
+should it merge with another scene?
+is the scene’s function actually chapter-level rather than scene-level?
+was the scene trying to do too much?
+One-page compressed version
+Scene Architecture Card
+
+Scene label:
+POV:
+Why it exists:
+Scene type:
+Surface situation:
+Underlying situation:
+Immediate objective:
+Opposition:
+Primary pressure:
+Power asymmetry:
+
+Entry state:
+Opening beat:
+Escalation beat:
+Turn:
+Exit state:
+Ending function:
+
+Emotional movement:
+Information entering:
+Information withheld:
+World pressure present:
+Dialogue/subtext mode:
+Pacing profile:
+
+What changes:
+What is lost if cut:
+Main risk:
+Revision focus:
+
+Simple scene test
+
+A scene is usually alive if you can answer yes to most of these:
+
+Does someone want something now?
+Is there real opposition?
+Is there asymmetry?
+Is pressure active?
+Does something shift?
+Does the ending create consequence or pull?
+Does the scene reveal character through behavior?
+Does the world shape what can happen?
+Would cutting it damage the chapter/book?
+
+If not, it may be setup disguised as scene.
+
+Important correction
+
+Do not think of scenes as little containers for information.
+Think of them as pressure exchanges.
+
+Information matters, but it should usually enter through:
+
+wanting
+resisting
+hiding
+failing
+exposing
+choosing
+
+That is what makes scenes feel alive.

@@ -1,0 +1,634 @@
+A revision workflow sheet should keep revision from turning into vague “make it better” thrashing.
+
+Its job is to answer:
+
+what kind of problem you are fixing right now
+what order to fix problems in
+what not to touch yet
+what counts as improvement
+when to stop revising
+
+This matters because revision has to be sequenced.
+If you line-edit before structure is stable, you waste time.
+If you keep changing structure after continuity and prose polish, you create chaos.
+
+So the revision workflow should move from:
+
+largest structural truths → behavioral truth → pacing and clarity → prose and polish
+
+Revision Workflow Sheet
+1. Draft Status
+
+Project:
+Draft version:
+Examples:
+
+zero draft
+rough draft 1
+full draft 1
+post-feedback draft
+pre-line-edit draft
+
+What this revision cycle is for:
+This must be specific.
+
+Examples:
+
+structural rebuild
+pacing correction
+sharpening character behavior
+prose compression
+continuity cleanup
+submission-ready polish
+
+What this revision cycle is not for:
+Important boundary.
+
+Examples:
+
+not for line-level polish
+not for world expansion
+not for inventing new side plots
+not for fixing every problem at once
+
+This field is more important than it looks.
+
+2. Highest-Level Diagnosis
+
+Before revising, diagnose what kind of draft you actually have.
+
+What is working already:
+List only what is real on the page.
+
+What is clearly not working:
+Be blunt.
+
+What is uncertain:
+Do not pretend certainty.
+
+Biggest source of life in the draft:
+Examples:
+
+one relationship
+one voice
+one pressure system
+one world feature
+one emotional track
+
+Biggest source of deadness in the draft:
+Examples:
+
+repetitive chapter function
+vague conflict
+overexplaining
+flat voice
+decorative worldbuilding
+no real escalation
+generic dialogue
+wrong POV distance
+
+This section prevents random revision.
+
+3. Revision Tier Selection
+
+You need to know what level you are working on.
+
+Tier 1 — Structural
+
+Used when:
+
+premise is muddy on the page
+chapters do not earn their place
+escalation is weak
+ending fails
+scenes repeat function
+the book/story shape is wrong
+Tier 2 — Character / Relationship / Behavior
+
+Used when:
+
+characters feel generic
+choices are unclear
+voices blur
+relationships are not moving
+scene behavior does not reveal inner architecture
+Tier 3 — Pacing / Information / Tension
+
+Used when:
+
+chapters drag
+info-dumps clog movement
+tension flattens
+the reader’s curiosity is mishandled
+scenes start too early or end too late
+Tier 4 — Prose / Style / Clarity
+
+Used when:
+
+sentence-level writing is flat
+rhythm is wrong
+language is generic
+too much filler remains
+diction does not match tone
+Tier 5 — Continuity / Logic / Consistency
+
+Used when:
+
+timeline breaks
+world rules contradict
+character details drift
+injuries, promises, clues, and facts do not line up
+Tier 6 — Final Polish
+
+Used when:
+
+the draft already works
+only refinement remains
+errors, compression, smoothness, and elegance are the target
+
+Current revision tier:
+Choose one primary tier only.
+
+You may note secondary concerns, but only one main tier should drive the pass.
+
+4. Revision Priorities
+
+List the 3–7 biggest problems for this pass only.
+
+For each:
+
+Problem:
+Where it appears:
+Why it matters:
+What fixing it probably requires:
+What not to do while fixing it:
+
+Example:
+
+Problem: chapters 4–7 all do the same emotional job
+Where: middle stretch
+Why it matters: the book feels stalled
+Likely fix: merge two chapters, escalate cost sooner, add a true midpoint turn
+Do not: line-edit dialogue yet
+
+This makes revision surgical.
+
+5. Pass Design
+
+This section defines the actual revision pass.
+
+Pass name:
+Examples:
+
+structure pass
+cast behavior pass
+tension pass
+prose compression pass
+continuity pass
+
+Primary goal:
+Secondary goal:
+Optional, keep it narrow.
+
+Unit of revision:
+Examples:
+
+full manuscript
+by part
+by chapter
+by scene
+by relationship thread
+by POV strand
+
+Revision method:
+Examples:
+
+annotate and cut
+reorder chapter cards
+rewrite scene skeletons first
+rewrite only chapter openings/endings
+compress exposition blocks
+track each character’s decisions through the draft
+read only dialogue
+read only world explanation
+read only one relationship arc
+
+This is very important. Different problems need different reading modes.
+
+6. Structural Pass Sheet
+
+Use this section when doing structural revision.
+
+For each chapter or major unit, ask:
+
+What is its function now:
+What should its function be:
+Does it change state:
+Does it escalate, reveal, deepen, or turn something:
+Could it be cut:
+Could it be merged:
+Could it move:
+Is it doing setup, payoff, or drift:
+
+Then ask globally:
+
+Where does the book/story truly begin:
+Where does it sag:
+Where does it repeat:
+Where does it turn too weakly:
+Where does it over-explain:
+Does the ending fulfill the actual book, not just the planned book:
+
+This pass should ignore line polish.
+
+7. Character / Relationship Pass Sheet
+
+Use this when the structure basically works but behavior is weak.
+
+For each main character:
+
+What they want in the draft:
+Is that actually legible on the page:
+What strategy they use repeatedly:
+Is it behaviorally visible or just stated:
+Where they feel most alive:
+Where they become generic:
+Where their voice blurs with others:
+Where their choices do not feel inevitable enough:
+
+For each key relationship:
+
+Current dynamic on the page:
+Desired dynamic:
+Where it moves:
+Where it stalls:
+Where subtext is missing:
+Where conflict is too explicit or too vague:
+Where dependency/tenderness/resentment becomes visible:
+
+This pass often benefits from reading only scenes involving one character or one pair.
+
+8. Pacing / Tension / Information Pass Sheet
+
+Use this when the draft functions but does not pull hard enough.
+
+For each chapter or scene:
+
+What keeps the reader moving here:
+Does it arrive too late or too early:
+Does it end at the strongest point:
+What pressure is active:
+What is repeated from prior scenes without escalation:
+What information enters:
+Was it delivered dramatically or dumped:
+Where can summary replace scene:
+Where does scene need to replace summary:
+
+Global questions:
+
+Where does curiosity drop:
+Where does explanation pile up:
+Where does tension flatten:
+Where are there too many connective passages:
+Is confusion productive or sloppy:
+
+This pass is usually about compression and pressure management.
+
+9. Prose / Style Pass Sheet
+
+Use only after the larger architecture is stable enough.
+
+For each chapter or selected section:
+
+Does the sentence rhythm match the chapter’s job:
+Where is the prose generic:
+Where is it overwritten:
+Where is emotion over-labeled:
+Where is description dead weight:
+Where is dialogue carrying too much exposition:
+Where are metaphors helping or hurting:
+Where can paragraphs be compressed:
+Where can wording become more precise:
+
+Global questions:
+
+Does the prose feel like this project and not default filler:
+Does the diction fit the tone contract:
+Are repeated phrases intentional or lazy:
+Where does the language lose pressure:
+
+Important rule:
+Do not let prose beautification hide structural weakness.
+
+10. Continuity / Logic Pass Sheet
+
+Use when the draft mostly works and now needs trustworthiness.
+
+Track:
+
+names
+locations
+timeline
+injuries
+possessions
+promises
+secrets
+clue placement
+world rules
+relationship state
+cause and effect
+age / chronology / memory consistency
+
+Ask:
+
+What facts changed accidentally:
+What rules broke:
+What consequences vanished:
+What emotional state was reset too quickly:
+What information appeared before it was earned:
+What thread was dropped:
+
+This pass is mostly about internal coherence.
+
+11. Cut / Merge / Promote Sheet
+
+This is a critical revision tool.
+
+Cut candidates
+
+List:
+
+scenes with no state change
+chapters that only bridge
+repeated emotional beats
+lore sections that do not alter behavior
+side characters adding no new pressure
+dialogue that says what earlier scenes already proved
+Merge candidates
+
+List:
+
+two chapters doing the same function
+two characters with overlapping pressure roles
+two relationships generating the same conflict flavor
+two reveals that should be one turn
+Promote candidates
+
+List:
+
+side characters who generate real life
+pairings that unexpectedly work
+world elements that actually shape decisions
+emotional threads carrying more than planned
+motifs that arose naturally and deserve reinforcement
+
+This section keeps revision evolutionary instead of purely corrective.
+
+12. Signal and Deadness Tracking
+
+Very important.
+
+Signal
+
+What is alive?
+
+best chapter
+best scene
+strongest line of conflict
+strongest emotional beat
+strongest voice section
+strongest use of world pressure
+Deadness
+
+What goes inert?
+
+flattest chapter
+most generic dialogue stretch
+most decorative world section
+weakest relationship scene
+least convincing choice
+paragraph types that go dead repeatedly
+
+Revision should protect signal and remove deadness.
+
+13. Risk Controls
+
+Every revision pass has dangers.
+
+Most likely way this pass could make the book worse:
+Examples:
+
+over-compress and lose atmosphere
+over-explain and kill subtext
+sharpen one character until ensemble balance breaks
+fix pacing by removing emotional breathing room
+make prose prettier but less alive
+overcorrect tone
+
+How to prevent that:
+
+This section is underrated and important.
+
+14. Completion Gate for the Pass
+
+You need a rule for when this pass is done.
+
+This pass is done when:
+Be concrete.
+
+Examples:
+
+every chapter has a distinct function
+protagonist decisions are legible in every key scene
+no chapter ends after its strongest exit point
+exposition blocks above X length are cut or dramatized
+all major voice overlaps are addressed
+continuity tracker has no red flags
+
+Without a completion gate, revision becomes endless.
+
+15. Stop / Escalate / Restart Decision
+
+At the end of a pass, decide which of these is true:
+
+Stop
+
+The pass succeeded enough. Move to next tier.
+
+Escalate
+
+The problem is bigger than this pass can solve. Move upward.
+Example:
+while doing prose revision, you realize the chapter is structurally dead.
+
+Restart
+
+The problem is foundational enough that the draft needs re-architecture.
+Use sparingly.
+
+This helps prevent denial.
+
+Recommended Revision Order
+
+Usually:
+
+Pass 1 — Structural
+
+Fix shape before language.
+
+Pass 2 — Character / Relationship
+
+Make behavior feel inevitable and distinct.
+
+Pass 3 — Pacing / Information
+
+Tighten movement and clarify what the reader gets when.
+
+Pass 4 — Prose / Style
+
+Improve sentence-level life.
+
+Pass 5 — Continuity / Logic
+
+Make the draft trustworthy.
+
+Pass 6 — Final Polish
+
+Remove friction, sharpen wording, clean errors.
+
+This order can vary, but large-to-small is usually right.
+
+Revision Tests
+
+You asked for stages, gates, and tests earlier; here is the revision version.
+
+Structural tests
+Can I describe each chapter’s function in one line?
+Does each chapter change state?
+Where does the real story begin?
+Does the ending fulfill the actual promise?
+Character tests
+Can I identify what each main character wants in each major scene?
+Do voices blur?
+Do choices arise from character logic or writer convenience?
+Where does each character feel most alive?
+Relationship tests
+What is each key pair really negotiating underneath?
+Does the relationship move?
+Is subtext present?
+Does the relationship generate repeated but varied pressure?
+Pacing tests
+Where does my attention drop?
+Where does pressure flatten?
+Where does the scene end too late?
+Where does explanation replace movement?
+Prose tests
+Is this sentence doing work?
+Is the diction project-specific or generic?
+Am I naming emotion instead of producing it?
+Is the rhythm matching the scene’s job?
+Continuity tests
+Would an attentive reader catch contradictions?
+Are promises, wounds, clues, and consequences remembered?
+Are world rules applied consistently enough?
+One-Page Revision Workflow Card
+Revision Pass Card
+
+Draft version:
+Pass name:
+Primary tier:
+Goal of this pass:
+Not fixing during this pass:
+
+Diagnosis
+
+What’s working:
+What’s broken:
+Biggest source of life:
+Biggest source of deadness:
+
+Priorities
+Method
+
+Unit: manuscript / part / chapter / scene / thread
+Approach: annotate / cut / reorder / rewrite / compress / track / read aloud / etc.
+
+Tests
+
+How I’ll know this pass is working:
+
+Risks
+
+How this pass could go wrong:
+
+Done when
+
+Completion gate:
+
+End decision
+
+Stop / escalate / restart
+
+Best Use by Draft Stage
+After rough first draft
+
+Use:
+
+structural pass
+character/relationship pass
+After structurally improved draft
+
+Use:
+
+pacing/information pass
+world-usefulness pass if relevant
+After solid working draft
+
+Use:
+
+prose/style pass
+continuity pass
+Near final
+
+Use:
+
+polish
+compression
+typo and consistency cleanup
+Hard rules for revision
+1. Do not fix everything at once
+
+That creates mush.
+
+2. Always revise at the largest broken level first
+
+Structure before style.
+
+3. Protect what has life, even if it was accidental
+
+Do not revise the project into correctness and kill its signal.
+
+4. Cut dead weight earlier than feels comfortable
+
+Dead material drains everything around it.
+
+5. Do not confuse nicer sentences with a better book
+
+A better sentence inside a dead chapter is still inside a dead chapter.
+
+6. Use the page as evidence
+
+If the notes say a character is intense but the page says bland, trust the page.
+
+Important correction
+
+Revision is not just “improving.”
+It is also:
+
+reclassifying
+cutting
+promoting
+redistributing weight
+discovering what the project actually is
+
+That is why the workflow needs both diagnosis and gates, not just checklists.

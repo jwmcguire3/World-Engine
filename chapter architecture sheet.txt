@@ -1,0 +1,543 @@
+A chapter architecture sheet should help answer:
+
+why this chapter exists
+what changes in it
+how it earns its place
+how it pulls the reader forward
+how it serves the book without becoming mechanical
+
+It should sit below the book architecture sheet and above the actual prose draft.
+
+The goal is not to over-outline every sentence.
+The goal is to make each chapter a working pressure unit.
+
+Chapter Architecture Sheet
+1. Chapter Identity
+
+Chapter number / title:
+Working label:
+A short description of what this chapter is doing.
+
+Examples:
+
+first crack in the alliance
+failed negotiation
+public humiliation
+clue disguised as routine
+lesson one: the wrong method
+the night everything tilts
+
+Why this chapter exists:
+This is one of the most important fields.
+
+A chapter should not exist because “something has to happen here.”
+It should exist because it performs a necessary function in the book.
+
+Examples:
+
+introduces the real pressure
+complicates the main desire
+reveals a false belief
+changes a relationship dynamic
+exposes a cost
+delivers key knowledge
+deepens the world through consequence
+turns the story in a new direction
+2. Placement Function
+
+This section defines what the chapter does in the larger structure.
+
+Where this chapter sits in the book:
+Examples:
+
+opening
+early setup
+first escalation
+pre-midpoint pressure
+midpoint turn
+collapse stretch
+ending approach
+final consequence
+resolution
+
+What this chapter must accomplish at this point in the book:
+This matters because the same type of scene means different things in different positions.
+
+What the reader should understand before this chapter begins:
+What the reader should understand after it ends:
+
+How this chapter changes the book’s state:
+Examples:
+
+more danger
+more clarity
+less trust
+more urgency
+more desire
+narrower options
+deeper cost
+irreversible exposure
+3. Chapter Spine
+
+This is the chapter’s internal backbone.
+
+Surface objective:
+What is happening on the surface?
+
+Underlying objective:
+What is really happening underneath?
+
+Examples:
+
+surface: get through dinner
+underlying: test who still has power
+surface: explain the process
+underlying: make the reader feel capable enough to continue
+
+Primary pressure in this chapter:
+What is squeezing the situation?
+
+Primary conflict type:
+Examples:
+
+interpersonal
+internal
+practical
+institutional
+status
+moral
+romantic
+informational
+
+What the chapter is really about in one line:
+Useful compression test.
+
+4. Opening Architecture
+
+A chapter opening should not just resume. It should orient and activate.
+
+How the chapter opens:
+Examples:
+
+in motion
+with a problem already live
+with aftermath
+with a question hanging
+with contrast to prior chapter
+with new information
+with a tonal shift
+with a sensory anchor
+with a line of voice
+
+What the opening immediately establishes:
+Examples:
+
+location
+pressure
+emotional state
+relationship tension
+practical objective
+danger
+mystery
+
+What the opening withholds:
+Useful for maintaining pull.
+
+Why this opening is stronger than starting earlier:
+Good anti-flab question.
+
+5. Scene / Beat Structure Within the Chapter
+
+This section maps movement without overfreezing it.
+
+You can define this as beats, mini-scenes, or sections.
+
+For each beat:
+
+Beat 1
+
+purpose
+who wants what
+what pressure is present
+what shifts
+
+Beat 2
+
+purpose
+who wants what
+what pressure increases
+what changes
+
+Continue as needed.
+
+At minimum, define:
+
+Entry state:
+What is true at the beginning?
+
+Escalation path:
+How does the chapter get worse, deeper, stranger, clearer, or more costly?
+
+Turn or pivot:
+Where does the chapter change shape?
+
+Exit state:
+What is true at the end that was not true at the start?
+
+This is one of the core fields.
+If entry and exit state are too similar, the chapter is probably weak.
+
+6. Character Use
+
+This section prevents people from “being present” without function.
+
+For each important character in the chapter:
+
+What they want in this chapter:
+What strategy they use:
+What they reveal:
+What they conceal:
+What pressure they contribute:
+How they change by the end, even slightly:
+
+Also ask:
+
+Who dominates the chapter’s energy?
+Who absorbs the cost?
+Who is misreading the situation?
+Who is forcing the chapter into motion?
+
+7. Emotional Architecture
+
+This matters a lot because many chapters are structurally fine but emotionally flat.
+
+Primary emotional tone:
+Examples:
+
+dread
+irritation
+yearning
+shame
+brittle humor
+procedural confidence
+confusion
+hope against evidence
+
+Emotional movement across the chapter:
+Examples:
+
+confidence → exposure
+irritation → panic
+flirtation → danger
+numbness → longing
+confusion → sick clarity
+overwhelm → usable clarity
+
+What emotional beat must land:
+What emotional beat must not be overplayed:
+
+What the reader should feel at the end:
+This is very useful.
+
+8. Information Architecture
+
+This is especially important for chapters that reveal, explain, or complicate.
+
+What information enters the book here:
+What information is clarified:
+What information is withheld:
+What information is distorted or misread:
+
+For fiction:
+
+clue
+world rule
+relationship truth
+motive hint
+background implication
+tactical knowledge
+
+For nonfiction:
+
+concept
+method
+example
+warning
+application step
+misconception correction
+
+How the information is delivered:
+Examples:
+
+dialogue
+action
+internal reflection
+example
+contrast
+demonstration
+anecdote
+conflict
+
+What would make this chapter feel like an info-dump:
+State the failure mode.
+
+9. Pacing and Pressure
+
+This section asks whether the chapter moves correctly.
+
+Chapter tempo:
+Examples:
+
+sharp and fast
+medium with one slow compression moment
+slow-burn but tightening
+procedural
+spiraling
+stop-start tension
+
+Where pressure increases:
+Where the chapter breathes:
+Where the chapter must not stall:
+
+What keeps the reader moving through this chapter:
+Examples:
+
+unanswered tension
+social danger
+tactical uncertainty
+desire
+useful knowledge
+impending consequence
+voice pleasure
+curiosity
+
+Likely drag point:
+Be honest.
+
+10. Chapter Ending Architecture
+
+This is one of the most important fields.
+
+A chapter ending should usually do more than stop.
+
+How the chapter ends:
+Examples:
+
+reversal
+new cost
+new question
+emotional sting
+tactical setback
+false win
+reveal
+dread beat
+choice point
+strong image
+instruction that changes how prior material is read
+
+What the ending changes:
+What pull it creates into the next chapter:
+What feeling lingers:
+
+Why this is the right ending point:
+Another anti-flab question.
+
+11. Book-Service Check
+
+This section ensures the chapter earns its existence globally.
+
+What function this chapter serves in the book:
+Examples:
+
+setup
+complication
+turn
+deepening
+consequence
+recovery
+revelation
+closing movement
+
+What would be lost if this chapter were cut:
+Very strong question.
+
+Could its function be absorbed into another chapter?
+Is this chapter carrying too much or too little?
+
+This is one of the best editing fields in the whole sheet.
+
+12. Prose / Voice Focus
+
+Not every chapter needs the same prose emphasis.
+
+What prose quality matters most here:
+Examples:
+
+clarity
+speed
+atmosphere
+intimacy
+aggression
+precision
+seduction
+dread
+authority
+readability
+
+What the prose should avoid here:
+Examples:
+
+excess reflection
+overwritten mood
+generic transition language
+repeating earlier emotional language
+exposition pileup
+tonal drift
+
+What kind of sentence rhythm fits this chapter:
+Short, dense, clipped, smooth, pressured, open, etc.
+
+13. Risk Flags
+
+This is very useful.
+
+Most likely way this chapter fails:
+Examples:
+
+nothing really changes
+emotional beat repeats earlier chapter
+too much explanation
+conflict is too diffuse
+scene goes on after its turning point
+chapter exists only to bridge two better chapters
+reader interest depends on later payoff, not present vitality
+
+What to check first in revision:
+
+14. Revision Pass Notes
+
+Keep this practical.
+
+Structure check
+Did the chapter earn its place?
+Did it change state?
+Character check
+Were wants clear?
+Were voices distinct?
+Did behavior reveal character?
+Pacing check
+Did it drag?
+Did it rush past the real scene?
+Information check
+Was clarity adequate?
+Was anything overexplained?
+Prose check
+Did the sentences match the chapter’s job?
+Did any paragraph go dead?
+Required fields before drafting a chapter
+
+At minimum, know these:
+
+why the chapter exists
+where it sits in the book
+surface objective
+underlying objective
+primary pressure
+entry state
+exit state
+what changes
+emotional movement
+ending mode
+
+If you do not know those, the chapter is likely still vague.
+
+Best fields to discover during drafting
+
+Do not over-lock these too early:
+
+exact beat rhythm
+exact emotional leakage
+best lines of dialogue
+micro-turns
+symbolic echoes
+paragraph rhythm
+strongest image
+
+Those often appear while drafting.
+
+Best fields to revise after the draft exists
+
+After the chapter is written, reassess:
+
+does it still serve the intended function?
+is its real function different than planned?
+is it carrying dead setup?
+does another character dominate it unexpectedly?
+should it be split, merged, cut, or repositioned?
+
+That last category matters a lot.
+
+One-page compressed version
+Chapter Architecture Card
+
+Chapter #:
+Working label:
+Why it exists:
+Placement in book:
+What must change:
+
+Surface objective:
+Underlying objective:
+Primary pressure:
+Primary conflict type:
+
+Opening mode:
+Entry state:
+Escalation path:
+Turn:
+Exit state:
+Ending mode:
+
+Main character wants:
+Dominant emotional movement:
+Information entering:
+Information withheld:
+
+Pacing profile:
+What keeps reader moving:
+What this chapter serves in the whole book:
+What is lost if cut:
+
+Main risk:
+Revision focus:
+
+Different chapter types
+
+It can help to classify chapters, because not all chapters do the same work.
+
+Common types:
+
+setup chapter
+pressure chapter
+revelation chapter
+relationship chapter
+decision chapter
+consequence chapter
+reorientation chapter
+instruction chapter for nonfiction
+demonstration chapter for nonfiction
+transition chapter — though these should usually still contain real movement
+
+If you know the type, you can judge it more fairly.
+
+Important correction
+
+A chapter should not be judged only by “is it exciting?”
+It should be judged by:
+
+does it create or alter pressure?
+does it change what the reader knows, fears, hopes, or expects?
+does it earn the next chapter?
+does it serve the book’s spine?
+
+That is the better standard.

@@ -1,0 +1,107 @@
+1. The core model in one paragraph
+
+Write down the compressed worldview of the whole system:
+
+Premise defines recurring human pressure. World defines the constraints, incentives, and systems that generate it. Characters are strategies for living under that pressure. Cast is the relational pressure web. Story engine is how trouble renews. Book architecture translates that into manuscript form. Chapter and scene architecture turn it into executable pressure units. Revision moves from structure to behavior to pacing to prose to continuity.
+
+That paragraph is the spine. If you lose that, the rest turns into isolated templates.
+
+2. The “designed vs discovered vs recognized later” split
+
+This is one of the most important process distinctions from the whole conversation.
+
+Keep the rule:
+
+Design before writing: premise, world pressure, cast roles, story engine, tone, book spine, POV, chapter function rules, opening/ending obligations.
+Discover after 3–10 scenes: true voice, best pairings, actual decision behavior, live pressures, dead traits, cast imbalance.
+Recognize after a larger draft: deeper theme, emotional center, long-run viability, hidden motifs, true change limits.
+
+That prevents premature certainty.
+
+3. The revision order
+
+This is load-bearing enough to preserve exactly:
+
+Structure → Character/Relationship → Pacing/Information → Prose → Continuity → Polish
+
+That order prevents a lot of wasted time.
+
+4. The lock-vs-open discipline
+
+Also important.
+
+Preserve the rule:
+
+lock the load-bearing engine early
+keep symbolic depth, deeper theme, and some expansions open longer
+trust the page over the notes
+protect what proves alive
+cut what stays dead
+
+That is a real operating rule, not just advice.
+
+5. The dashboard logic
+
+Even if you do not preserve the whole dashboard, preserve these fields:
+
+current phase
+what is locked
+what is open
+current bottleneck
+next gate
+biggest source of life
+biggest source of deadness
+next 3 real tasks
+what you are forbidden to do until those are done
+
+That is enough to keep the system from dissolving.
+
+6. The minimum object model
+
+If you are carrying implementations into fresh chats, keep the exact object model you settled on:
+
+project
+premise
+world
+cast
+character
+relationship
+book
+chapter
+scene
+revision_pass
+continuity_entry
+dashboard
+
+That list matters because it defines the MVP shape.
+
+7. The template/plugin split
+
+This is another thing worth preserving exactly:
+
+Templates hold the knowledge model. Plugin features handle creation, validation, rollups, gates, continuity checks, and manuscript assembly.
+
+That is the right architectural split.
+
+8. The stopping rules
+
+These are easy to lose and very useful.
+
+Keep:
+
+Stop planning and move to writing when:
+
+premise is clear
+world pressure is clear enough
+cast functions are distinct
+story engine exists
+tone contract exists
+
+Stop revising architecture and move to full draft when:
+
+test scenes show live behavior
+at least 2–4 pairings work
+dead traits have been cut
+world pressure shows up in decisions
+
+That protects against endless design.
